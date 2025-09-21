@@ -1,0 +1,1 @@
+All content on this wiki is licensed under GPLv3
