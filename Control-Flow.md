@@ -1,3 +1,6 @@
+# Statement separator
+use the sequence `⛃╘⼫` to separate statements (like ; in other languages)
+
 # Named Lambdas
 
 # Subroutines
