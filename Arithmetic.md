@@ -1,0 +1,12 @@
+# Arithmetic
+(all ops are non-overloadable)
+## + (Add then subtract 5)
+Adds a and b then subtracts 5
+```
++ a b
+```
+
+## — (multiply)
+(thats an em dash!)
+Multiplies two numbers together
+`a b —`
