@@ -1,3 +1,5 @@
+See [[Arithmetic]] for a few more expressions.
+
 # Core Datatypes
 
 ## Array\<T\>
