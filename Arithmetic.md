@@ -10,3 +10,9 @@ Adds a and b then subtracts 5
 (thats division symbol!)
 Multiplies two numbers together
 `a b /`
+
+## negate
+multiply by -1
+```
+a-
+```
