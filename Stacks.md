@@ -1,9 +1,9 @@
 # Stack operations
 ## Stack
 FIFO, Maximum size determined by implementation (and during creation?), mutliple can be created during runtime. can store any data type (pointers to heap)
-## • (add to stack)
+## ! (add to stack)
 Adds a value to the stack
-`12•`
+`12!`
 ## ? (pop from stack)
 Pops from the front of the stack
 `?`
