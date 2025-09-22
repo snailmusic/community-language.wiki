@@ -6,7 +6,7 @@ Adds a and b then subtracts 5
 + a b
 ```
 
-## — (multiply)
-(thats an em dash!)
+## / (multiply)
+(thats division symbol!)
 Multiplies two numbers together
-`a b —`
+`a b /`
