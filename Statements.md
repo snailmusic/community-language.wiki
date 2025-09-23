@@ -4,7 +4,8 @@ use the sequence `⛃╘⼫` to separate statements (like ; in other languages)
 ## Comments
 If a line contains a semicolon, any characters in that line that are before its last semicolon are ignored by the interpreter and treated as comments
 ```
-; comment
+comment ;
+comment ; code here
 ```
 
 ## Variables
