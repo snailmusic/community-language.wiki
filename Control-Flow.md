@@ -17,14 +17,14 @@ has no arguments, use stack to communicate or something
 
 TODO: do we need to add statement separators in this example?
 ```
-; some code some code
-; blah blah
+some code some code ;
+blah blah ;
 goto :xyz
-; eef freef
+eef freef ;
 
 xyz:
-    ; more code
-    ; more code
+    more code ;
+    more code ;
     return
 ```
 
